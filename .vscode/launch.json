@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "1. Explore data (eda.py)", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/src/eda.py", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}" },
+    { "name": "2. Train model", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/src/train.py", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}" },
+    { "name": "3. Predict demo", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/src/predict.py", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}" },
+    { "name": "4. Web app (Streamlit)", "type": "debugpy", "request": "launch",
+      "module": "streamlit", "args": ["run", "app.py"], "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}" },
+    { "name": "Run tests", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/tests/test_churn.py", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}" }
+  ]
+}

@@ -1,0 +1,2 @@
+# Optional extra (the project works without it)
+xgboost   # adds XGBoost to the model comparison automatically
